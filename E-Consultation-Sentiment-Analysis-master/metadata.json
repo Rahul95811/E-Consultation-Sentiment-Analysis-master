@@ -1,0 +1,5 @@
+{
+  "name": "E-Consultation Sentiment Analysis",
+  "description": "An AI-powered tool to analyze stakeholder comments from e-consultations. It provides sentiment analysis, summary generation, and a word cloud to quickly discern feedback patterns and key topics.",
+  "requestFramePermissions": []
+}
